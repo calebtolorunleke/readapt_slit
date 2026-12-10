@@ -1,5 +1,6 @@
 import Link from "next/link";
 import React from "react";
+import Image from "next/image";
 
 const page = () => {
   const navigation = [
@@ -33,6 +34,14 @@ const page = () => {
 
       {/* campaign hero */}
       <section className="relative flex min-h-screen items-end overflow-hidden bg-[#77736c]">
+        <Image
+          src="/joks-campaigns.jpeg"
+          alt="Joks Clothing luxury fashion campaign featuring elegant contemporary looks"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center"
+        />{" "}
         <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/5 to-black/10" />
         <div className="relative z-[1] max-w-[1600px] px-6 pb-20 text-white md:px-12 md:pb-28">
           <p className="mb-5 text-[10px] uppercase tracking-[0.5em] md:text-xs">
